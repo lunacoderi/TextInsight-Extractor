@@ -1,0 +1,24 @@
+# Local caches
+node_modules/
+__pycache__/
+*.pyc
+.env
+
+# Build artifice
+/dist
+/build
+/.temp
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+AGENTS.md
+
+# IDE settings
+.idea/
+.vscode/
