@@ -1,0 +1,4 @@
+Launch idea | pin down the gating factor for remote reading insights project
+Team sync | blocked by API key regeneration, need to loop DevOps in
+Personal | lock down lunchtime walk before heading into urgent sprint work
+Experiment log | happy with the speculative sentiment tags, makes sense for quick triage
