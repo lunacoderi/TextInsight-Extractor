@@ -1,0 +1,10 @@
+[project]
+name = "text-insight-voyage"
+version = "0.1.0"
+description = "A solo tool that turns note streams into human-ready insights."
+authors = ["lunacoderi <efwyvh97944@outlook.com>"]
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.poetry.dependencies]
+python = "^3.11"
